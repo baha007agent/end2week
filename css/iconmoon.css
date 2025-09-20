@@ -35,9 +35,6 @@
 .icon-vector-3:before {
   content: "\e904";
 }
-.icon-vector-1:before {
-  content: "\e905";
-}
 .icon-typescript:before {
   content: "\e906";
 }
@@ -80,7 +77,6 @@
 }
 .icon-js:before {
   content: "\e90d";
-  color: #fff;
 }
 .icon-graphQL:before {
   content: "\e90e";
